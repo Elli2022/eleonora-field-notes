@@ -128,6 +128,38 @@ It reflects the kind of company-facing work I want more of: practical, clear, an
     `.trim(),
   },
   {
+    slug: "auth-blog-platform-lineage",
+    title: "Auth Blog Platform — consolidation",
+    excerpt:
+      "Early MERN microservice experiments archived and replaced by a single deployable auth + blog platform with bcrypt, CI/CD, and a live demo.",
+    year: 2026,
+    role: "Consolidation, security fixes, portfolio cleanup",
+    tech: ["Next.js", "MongoDB", "JWT", "bcrypt", "Netlify"],
+    tags: ["archive", "fullstack", "auth", "rebuild"],
+    featured: true,
+    links: {
+      demo: "https://auth-blog-platform.netlify.app/",
+      repo: "https://github.com/Elli2022/auth-blog-platform",
+    },
+    body: `
+## Starting point
+
+In late 2023 I experimented with separate MERN repos (\`fullstack-application\`, \`fullstack-application-legacy\`, \`fullstack-app-backend-service\`). They explored microservice-style structure but had weak security (MD5 passwords, hardcoded JWT secrets) and never became portfolio-ready.
+
+## What I changed
+
+- consolidated the idea into **auth-blog-platform** — one maintainable Next.js codebase
+- replaced MD5 with bcrypt and proper environment-based secrets
+- added CI/CD, health checks, and a live Netlify demo
+- archived the three predecessor repos on GitHub (June 2026)
+- built **community-hub** as the heavier full-stack follow-up (PostgreSQL, social features, OpenAPI)
+
+## Why it is included here
+
+Recruiters do not need every early experiment on your profile — they need a clear story. This entry documents how I retire weak repos instead of letting them clutter GitHub, and what replaced them.
+    `.trim(),
+  },
+  {
     slug: "firebase-rest-lesson-exercises",
     title: "Firebase REST Lesson Exercises",
     excerpt:
